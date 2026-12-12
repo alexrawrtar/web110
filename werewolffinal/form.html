@@ -1,0 +1,95 @@
+<link>
+<!DOCTYPE html>
+<!--Alex Tarwater 9/17/2026-->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form</title>
+  <link rel="stylesheet" href="final.css">
+</head>
+<nav>
+    <ul>
+<li><a href="home.html"><b>Home</b></a></li>
+
+<li><a href="origin.html"><b>The origin of the Werewolf</b></a></li>
+
+<li><a href="miscon.html"><b>Misconceptions</b></a></li>
+
+<li><a href="modern.html"><b>The modern werewolf</b></a></li>
+
+<li><a href="form.html"><b>Form</b></a></li>
+</ul>
+</nav>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>Form</h1>
+    </header>
+
+    <main>
+      <article>
+        <section>
+          <h2>Please complete the following form.</h2>
+          <img class="imgcenter" src="werewolfrock.jpg" alt="Werewolf posing on a rock" img/>
+        <div class="form-group">
+        <form method="post" action="https://webdevbasics.net/scripts/demo.php">
+            <label for="FirstName">First Name</label>
+                <input type="text" id="FirstName" name="FirstName" maxlength="30" required>
+                 <label for="LastName">Last Name</label>
+                <input type="text" id="LastName" name="LastName" maxlength="30" required>
+
+</div>
+<div class="form-group">
+            <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+</div>
+<div class="form-group">
+            <label for="email">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="123-456-7890" required>
+</div>
+
+<div class="form-group">
+            <label>How would you prefer we contact you?</label>
+            <div class="contact-options">
+                <div class="radio-option">
+                <input type="radio" id="contactEmail" name="contactPreference" value="Email"required>
+                <label for="contactEmail">Email</label>
+                </div>
+
+                  <div class="contact-options">
+                <div class="radio-option">
+                <input type="radio" id="Text" name="contactPreference" value="phone"required>
+                <label for="Text">Text</label>
+                </div>
+
+                  <div class="contact-options">
+                <div class="radio-option">
+                <input type="radio" id="contact" name="contactPreference" value="Email"required>
+                <label for="contactEmail">No Preference</label>
+                </div>
+
+                <div>
+                    <label>Check All That Apply</label>
+                    <form action="/action_page.php">
+                        <input type="checkbox" id="18+" name="18+" value="18+">
+                        <label for="love"> I love werewolves!</label>
+                        <input type="checkbox" id="-18" name="-18" value="-18">
+                        <label for="hate"> I dislike werewolves!</label> 
+                        <input type="checkbox" id="USA" name="USA" value="USA">
+                        <label for="informed"> This was informing</label>
+                        <input type="checkbox" id="Other" name="Other" value="Other">
+                        <label for="knew"> I already knew this.</label>
+                    </form>
+                </div>
+<div class="form-group">
+    <button type="submit">Submit</button>
+</div>
+        </section>
+
+    <footer>
+      <p>Alex Tarwater 2026 <a href="alex.thetar@gmail.com" >My email</a></p>
+    </footer>
+  </div>
+</body>
+</html>
