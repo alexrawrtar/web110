@@ -1,0 +1,48 @@
+body{  
+     background-image:url(https://media.istockphoto.com/id/2228668763/photo/silhouette-of-howling-wolf-against-dark-toned-blood-background-and-full-red-moon-or-wolf-in.jpg?s=612x612&w=0&k=20&c=LpZsKR0QOG4KQ65oOjZuAt8Vc9BIzGdikpReX5ub_5A=)
+     ; margin: 0%; padding: 0%; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; color: #819baf; line-height: 1.6; background-color: #f0f8ff; background-size: cover;
+}
+header{
+    background-color: #3a3533; padding: .5rem .5rem; margin-bottom: .5rem; text-align: center; color: #ffffff; justify-content: space-evenly;
+}
+
+ header h1{
+      background-color: #3a3533; padding: .5rem .5rem; margin-bottom: .5rem; text-align: center; color: #ffffff; text-align: center;
+ }
+
+h1{
+    font-size: 1.5em; text-align: center;
+}
+nav{
+    background-color: #1e1d1c; padding: .5rem 0;
+}
+nav ul {
+    list-style-type: none; display: flex; justify-content: space-evenly;
+}
+nav a {
+    color: #ffffff; text-decoration: none; font-size: 1.2rem;
+}
+nav a:hover {
+    color: #d9e8d8; text-decoration: underline;
+}
+main{
+    max-width: 90%; margin: 0 auto; padding: 1rem;
+}
+section{
+    background-color: #3a3533; margin-bottom: 1rem; padding: .5rem; border-radius: 25px; 
+}
+h2{
+    color: #fdfdff; margin-bottom: .5rem; font-size: 1rem; text-align: center;
+}
+p{
+    font-size: 1rem; margin-bottom: .5rem; color: #ffffff; justify-content: space-evenly;
+}
+img{
+    width: 30%; height: auto; border-radius: 8px; margin-bottom: 1rem; margin: 20px;
+}
+.imgcenter{
+margin-left:35%;
+}
+footer{
+    background-color: #1e1d1c; text-align: center; padding: 1rem 0; margin-top: .5rem;
+}
